@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zayd Food</title>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Google Fonts: Poppins & Elegant Italian Font (Playfair Display) -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,600;1,800&family=Poppins:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="logo-wrapper">
+            <!-- اللوغو الدائري الأصلي -->
+            <div class="logo-circle">
+                <span class="logo-text-orange">Z<span>AYD</span></span>
+                <span class="logo-text-sub">Food</span>
+            </div>
+            
+            <!-- أيقونة الشيف المتناسقة مع اللوغو -->
+            <div class="chef-icon-container">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- قبعة الشيف باللون البرتقالي المطابق للوغو -->
+                    <path d="M12 2C9.5 2 7.5 4 7.5 6.5C6 6.5 4.5 7.5 4.5 9.5C4.5 11.5 6 12.5 7.5 12.5V17C7.5 18 8.5 19 9.5 19H14.5C15.5 19 16.5 18 16.5 17V12.5C18 12.5 19.5 11.5 19.5 9.5C19.5 7.5 18 6.5 16.5 6.5C16.5 4 14.5 2 12 2Z" fill="#e67e22"/>
+                    <!-- قاعدة القبعة باللون البني -->
+                    <rect x="8.5" y="17" width="7" height="3" rx="1" fill="#ffffff"/>
+                    <rect x="9.5" y="20" width="5" height="1.5" fill="#e67e22"/>
+                </svg>
+            </div>
+
+            <!-- حاوية النصوص المحدثة لتنسيق الاسم والنوع بشكل إيطالي أنيق -->
+            <div class="brand-text">
+                <span class="restaurant-name-italian">Zayd Food</span>
+                <span class="restaurant-sub-italian">Snack & Café</span>
+            </div>
+        </div>
+
+        <nav id="nav-menu">
+            <a href="#home" class="active">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#location">Find Us</a>
+            <a href="#order" class="nav-btn">Order Now</a>
+        </nav>
+        <div class="header-socials">
+            <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://tiktok.com" target="_blank"><i class="fab fa-tiktok"></i></a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <span class="badge">Snack & Café - Best Food in Town 🇲🇦</span>
+            <h1>Taste the Passion in <br>Every Single <span>Bite</span></h1>
+            <p>Discover our legendary selection of crispy burgers, Italian pizzas, tacos, and fresh desserts prepared daily with love.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Explore Menu 🍔</a>
+                <a href="#order" class="btn btn-secondary">Order Now 📞</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="section-title">
+            <h2>Our Delicious Menu</h2>
+            <p>Fresh ingredients, bold flavors, crafted just for you</p>
+        </div>
+
+        <div class="menu-grid">
+            <!-- Item 1: Burger -->
+            <div class="menu-card">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=80" alt="Zayd Classic Burger">
+                </div>
+                <div class="card-info">
+                    <div class="badge-price">55 DH</div>
+                    <h3>Zayd Classic Burger</h3>
+                    <p>Premium grilled beef patty, melted cheddar cheese, fresh lettuce, and our signature Zayd sauce.</p>
+                    <button class="order-item-btn">Order Now <i class="fab fa-whatsapp"></i></button>
+                </div>
+            </div>
+
+            <!-- Item 2: Pizza -->
+            <div class="menu-card">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=500&q=80" alt="Supreme Chicken Pizza">
+                </div>
+                <div class="card-info">
+                    <div class="badge-price">69 DH</div>
+                    <h3>Supreme Chicken Pizza</h3>
+                    <p>Marinated chicken breast, bell peppers, black olives, and rich mozzarella cheese on a Neapolitan crust.</p>
+                    <button class="order-item-btn">Order Now <i class="fab fa-whatsapp"></i></button>
+                </div>
+            </div>
+
+            <!-- Item 3: Tacos -->
+            <div class="menu-card">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=500&q=80" alt="Maxi Mix Tacos">
+                </div>
+                <div class="card-info">
+                    <div class="badge-price">45 DH</div>
+                    <h3>Maxi Mix Tacos</h3>
+                    <p>Filled with grilled chicken, minced meat, French fries, and our authentic Algerian sauce.</p>
+                    <button class="order-item-btn">Order Now <i class="fab fa-whatsapp"></i></button>
+                </div>
+            </div>
+
+            <!-- Item 4: Salad -->
+            <div class="menu-card">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=500&q=80" alt="Caesar Salad">
+                </div>
+                <div class="card-info">
+                    <div class="badge-price">35 DH</div>
+                    <h3>Zayd Caesar Salad</h3>
+                    <p>Crispy romaine lettuce, grilled chicken strips, garlic croutons, and rich parmesan cheese dressing.</p>
+                    <button class="order-item-btn">Order Now <i class="fab fa-whatsapp"></i></button>
+                </div>
+            </div>
+
+            <!-- Item 5: Dessert -->
+            <div class="menu-card">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=500&q=80" alt="Chocolate Lava Cake">
+                </div>
+                <div class="card-info">
+                    <div class="badge-price">30 DH</div>
+                    <h3>Chocolate Lava Cake</h3>
+                    <p>Warm chocolate cake with a molten chocolate center, served with a scoop of vanilla ice cream.</p>
+                    <button class="order-item-btn">Order Now <i class="fab fa-whatsapp"></i></button>
+                </div>
+            </div>
+
+            <!-- Item 6: Drink -->
+            <div class="menu-card">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=500&q=80" alt="Fresh Mojito">
+                </div>
+                <div class="card-info">
+                    <div class="badge-price">20 DH</div>
+                    <h3>Signature Lemon Mojito</h3>
+                    <p>Refreshing blend of fresh lime, mint leaves, brown sugar, soda, and crushed ice.</p>
+                    <button class="order-item-btn">Order Now <i class="fab fa-whatsapp"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="location-section">
+        <div class="section-title">
+            <h2>Visit Our Snack & Café</h2>
+            <p>Come and enjoy your meal in a warm, cozy atmosphere</p>
+        </div>
+        <div class="map-container">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d106316.591079366!2d-7.669316694665403!3d33.57240243553427!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xda7cd4778aa113b%3A0xb06c1d84f310fd3!2sCasablanca!5e0!3m2!1sen!2sma!4v1700000000000!5m2!1sen!2sma" 
+                width="100%" 
+                height="350" 
+                style="border:0; border-radius: 15px;" 
+                allowfullscreen="" 
+                loading="lazy">
+            </iframe>
+        </div>
+        <div class="direction-btn-container">
+            <a href="https://maps.google.com" target="_blank" class="direction-btn">
+                <i class="fas fa-map-marker-alt"></i> Get Directions
+            </a>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section id="order" class="order-section">
+        <div class="order-container">
+            <h2>Hungry? Order Online in Seconds!</h2>
+            <p>Get your favorite food delivered hot to your doorstep, or book your table now.</p>
+            
+            <div class="contact-methods">
+                <a href="https://wa.me/212600000000?text=Hello%20Zayd%20Food,%20I'd%20like%20to%20order%20from%20the%20menu" target="_blank" class="contact-card whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>Order via WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-follow-section">
+            <span class="follow-text">Follow us</span>
+            <div class="footer-large-socials">
+                <a href="https://facebook.com" target="_blank" class="social-icon fb" aria-label="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://instagram.com" target="_blank" class="social-icon ig" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+        <p class="copyright-text">&copy; 2026 Zayd Food - Snack & Café. All rights reserved.</p>
+    </footer>
+
+    <script src="./Script.js"></script>
+</body>
+</html>
